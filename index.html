@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Show Me a Magic Trick</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Playfair+Display:ital,wght@1,600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/style.css">
+  </head>
+  <body>
+    <canvas id="starsCanvas"></canvas>
+    
+    <div id="app">
+      <div class="glass-container">
+        
+        <!-- Phase 1: Intro -->
+        <section id="phase-intro" class="phase active">
+          <div class="magic-icon floating">✨</div>
+          <h1 class="title">Show Me a<br><span class="highlight glow-text">Magic Trick</span></h1>
+          <p class="subtitle">I can read your mind across the digital void.</p>
+          <button id="btn-start" class="glow-btn">
+            <span class="btn-text">Begin The Illusion</span>
+            <div class="btn-glow"></div>
+          </button>
+        </section>
+
+        <!-- Phase 2: Selection -->
+        <section id="phase-selection" class="phase">
+          <h2 class="title-sm">Pick exactly <span class="highlight glow-text">ONE</span> card.</h2>
+          <p class="subtitle">Focus your thoughts. Memorize it. Lock it in your mind.</p>
+          <div class="card-grid" id="card-grid-1">
+             <!-- Cards injected by JS -->
+          </div>
+          <button id="btn-locked" class="glow-btn">
+            <span class="btn-text">I have my card</span>
+            <div class="btn-glow"></div>
+          </button>
+        </section>
+
+        <!-- Phase 3: Scanning -->
+        <section id="phase-scanning" class="phase">
+          <div class="scanner-container">
+            <div class="scan-orb"></div>
+            <div class="scan-rings">
+              <div class="ring r1"></div>
+              <div class="ring r2"></div>
+              <div class="ring r3"></div>
+            </div>
+          </div>
+          <h2 class="scanning-text pulse-text">Scanning neural pathways...</h2>
+          <p class="subtitle type-fx" id="scan-subtext">Isolating visual cortex patterns...</p>
+        </section>
+
+        <!-- Phase 4: Reveal -->
+        <section id="phase-reveal" class="phase">
+          <h2 class="title-sm">I removed <span class="highlight glow-text">YOUR</span> card.</h2>
+          <p class="subtitle">Look closely. Your card is gone.</p>
+          <div class="card-grid reveal-grid" id="card-grid-2">
+             <!-- Cards injected by JS -->
+          </div>
+          <button id="btn-restart" class="ghost-btn">Play Again</button>
+        </section>
+
+      </div>
+    </div>
+    
+    <script type="module" src="/main.js"></script>
+  </body>
+</html>
