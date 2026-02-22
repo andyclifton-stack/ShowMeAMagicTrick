@@ -3,6 +3,7 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
+  "homepage": "https://andyclifton-stack.github.io/ShowMeAMagicTrick/",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
